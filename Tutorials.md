@@ -1,0 +1,2 @@
+**[Generative Artistry](https://generativeartistry.com/tutorials/)**
+Tim Holman ve Ruth John tarafından hazırlanmış bu sitede yaratıcı kodlama fikir ve tekniklerini interaktif derslerle denemek mümkün.
